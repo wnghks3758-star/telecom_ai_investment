@@ -150,6 +150,34 @@ if not filtered_df.empty:
         m2.markdown(f'<div class="metric-card"><div class="metric-title">진행 중</div><div class="metric-value">{ongoing_projects}건</div></div>', unsafe_allow_html=True)
         m3.markdown(f'<div class="metric-card"><div class="metric-title">주력 방식</div><div style="font-size: 18px; font-weight:800; color:#0F172A; margin-top:8px;">{top_method}</div></div>', unsafe_allow_html=True)
 
+    if sel_comp == "SK텔레콤":
+        st.markdown("<br>", unsafe_allow_html=True)
+        st.info("""
+            ### 🎯 SK텔레콤 AI 전략 로드맵
+            ---
+
+            #### 1. AI 인프라 슈퍼 하이웨이 (AI Infrastructure Superhighway)
+            SKT는 전국 단위의 촘촘한 AI 인프라를 구축해 대한민국을 아시아·태평양 지역의 AI 허브로 만들겠다는 목표를 추진하고 있음
+
+            * **핵심 3대 축:** AI 데이터센터(AIDC), 구독형 GPU 클라우드 서비스(GPUaaS), 에지 AI(Edge AI)
+            * **단계별 인프라 확장:** 2024년 12월 서울 가산 AIDC 개소 및 GPUaaS 상용화를 시작으로, 향후 지역 거점(울산 등)에 100MW 이상의 하이퍼스케일 AIDC를 순차적으로 구축하고 장기적으로는 기가와트(GW)급으로 확장할 계획
+            * **맞춤형 사업 모델 (MWC 2025 발표):** 인프라 수익화를 가속하기 위해 구독형 GPUaaS, 소규모 모듈러 AIDC, 보안이 중요한 기업을 위한 고객 전용(Dedicated) 온프레미스 AIDC, 하이퍼스케일 AIDC 등 4대 모델로 사업을 세분화하여 공략
+
+            #### 2. AI 피라미드 2.0 전략 본격화 (B2B/B2C AI 수익화)
+            기존에 발표했던 AI 피라미드 전략을 '수익 창출' 중심으로 업그레이드한 2.0 로드맵. AI 인프라(1층)에서 얻은 수익을 바탕으로 B2B와 B2C 영역으로 파이를 확장하는 계획임
+
+            * **글로벌 B2C 에이전트 출시:** 가입자 890만 명을 돌파한 국내 대표 AI 개인비서 '에이닷(A.)'을 고도화함과 동시에, 차별화된 완결형 글로벌 AI 에이전트인 '에스터(Aster, A*)'를 연내 북미 시장에 정식 출시하여 글로벌 진출을 본격화
+            * **B2B 시장 공략:** 기업 맞춤형 AI 에이전트와 데이터 사업에 집중하여 실질적인 수익을 창출할 계획
+        
+
+            #### 3. 국가 AI 주권 및 안보 (B2G / 국방)
+            국가 단위의 초거대 AI 모델 개발 및 안보망 실증을 통해, 국가 차원의 **'소버린 AI(Sovereign AI)'** 역량을 확보하고 신뢰성 있는 레퍼런스를 구축
+                
+            * **독파모 프로젝트(A.X K1):** 국가 주도 초거대 AI 파운데이션 모델 개발 참여 및 국방망 적용 실증
+            * **전략적 가치:** 공공/국방 시장 수주를 위한 압도적 신뢰도 확보 및 국가 안보 기술 기반의 AI 생태계 주도
+                """)
+        
+            
 # =====================================================================
 # 2단계: 포트폴리오 매트릭스
 # =====================================================================
